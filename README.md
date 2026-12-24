@@ -1,8 +1,8 @@
-# Golddesk
+# Goldesk
 
 Windows desktop organizer by Jin (v1.56.0.0)
 
-- Copyright (c) 2026 Golddesk / Jin
+- Copyright (c) 2026 Goldesk / Jin
 - SHA-256: `76E1923552EFBC1D341B67756C0AEE157A01E4BD3FC8B0321664C5A01E308052`
 
 ## 使用声明 / Usage Terms
